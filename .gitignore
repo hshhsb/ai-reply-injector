@@ -1,0 +1,6 @@
+node_modules/
+*.log
+*-state.json
+*.flag
+.tmp-*
+.DS_Store

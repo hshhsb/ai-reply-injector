@@ -1,0 +1,34 @@
+{
+  "name": "ai-reply-injector",
+  "version": "1.0.0",
+  "description": "预设 AI 下一次回复，并让它真实进入会话上下文（DeepSeek Harness 插件）",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": { "default": "./index.js" },
+    "./client": { "default": "./client.js" },
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "docs/DETAIL.md",
+    "locale/*.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
