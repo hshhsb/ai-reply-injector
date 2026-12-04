@@ -67,4 +67,4 @@ ai-reply-injector/
 ├── locale/           # 插件市场展示文案（zh/en）
 └── package.json
 许可证
-MIT
+Apache-2.0-1-ov-file
